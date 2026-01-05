@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Last Supper — 33</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #fdfdfc;
+  --text: #111;
+  --border: #111;
+  --invert: #000;
+}
+
+body.dark {
+  --bg: #0f0f0f;
+  --text: #f5f5f5;
+  --border: #f5f5f5;
+  --invert: #fff;
+}
+
+body.dark .age,
+body.dark .dresscode-title {
+  color: #aa3355;
+}
+
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+.frame {
+  border: 6px solid var(--border);
+  margin: 12px;
+  min-height: calc(100vh - 24px);
+}
+
+.toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.container {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 80px 20px 110px;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  letter-spacing: 0.18em;
+  margin-bottom: 12px;
+}
+
+.age {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin-bottom: 36px;
+  color: #660033;
+}
+
+.subtitle {
+  font-style: italic;
+  opacity: 0.7;
+  margin-bottom: 56px;
+}
+
+
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    .label {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-top: 24px;
+    }
+
+    .dresscode-title {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 22px;
+      margin-bottom: 8px;
+        color: #660033;
+    }
+
+    .dresscode-sub {
+      font-style: italic;
+      margin-bottom: 24px;
+    }
+
+
+.divider {
+  width: 32px;
+  height: 1px;
+  background: var(--border);
+  margin: 56px auto;
+  opacity: 0.6;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button {
+  padding: 14px;
+  border-radius: 30px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  letter-spacing: 0.12em;
+  font-size: 12px;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.15s ease;
+}
+
+button:hover {
+  background: var(--invert);
+  color: var(--bg);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* FORM */
+form {
+  margin-top: 32px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.plusone {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+}
+
+footer {
+  margin-top: 96px;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  opacity: 0.6;
+}
+
+/* TRANSITION */
+.transition {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  letter-spacing: 0.14em;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1s ease;
+  z-index: 50;
+  padding: 24px;
+}
+
+.transition.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+</style>
+</head>
+
+<body>
+
+<div class="toggle" onclick="toggleDark()">DARK</div>
+
+<div class="frame">
+<div class="container">
+
+<h1>THE LAST SUPPER</h1>
+<div class="age">33</div>
+<div class="subtitle">A gathering before the night unfolds.</div>
+
+      <section>
+        <p>Bread. Wine. Witnesses.</p>
+        <p>
+          I’m turning 33 —<br>
+          an age worth ritual, drama, and a proper gathering.
+        </p>
+        <p>
+          We begin with supper at my place.<br>
+          After midnight, we continue dancing.
+        </p>
+      </section>
+
+
+<div class="divider"></div>
+
+<!-- DETAILS -->
+    <section class="details">
+      <div class="label">Date</div>
+      <p>Saturday, 14.02.2026</p>
+
+      <div class="label">Time</div>
+      <p>19:00</p>
+
+      <div class="label">Place</div>
+      <p>Mollstraße 3A, 10178, Berlin</p>
+    </section>
+
+    <div class="divider"></div>
+
+
+
+<!-- DRESS CODE -->
+    <section>
+      <div class="dresscode-title">Dress Code</div>
+      <div class="dresscode-sub">Saints &amp; Sinners</div>
+
+      <p>
+        Think modern biblical silhouettes —<br>
+        interpreted through fashion, not costume.
+      </p>
+
+      <p>
+        <strong>Palette:</strong> black, burgundy, off-white, muted gold<br>
+        <strong>Materials:</strong> silk, leather, tailoring, draping
+      </p>
+
+      <p>
+        Elegant. Minimal. Intentional.<br>
+        No costumes. No irony. No halos.
+      </p>
+    </section>
+
+
+<div class="divider"></div>
+
+<section>
+<p>
+Space at the table is limited.<br>
+Please respond.
+</p>
+
+<div class="buttons">
+  <button onclick="openRSVP()">Accept the Invitation</button>
+  <button onclick="decline()">Decline with Regret</button>
+</div>
+
+<form id="rsvpForm" style="display:none;">
+  <input type="text" name="name" placeholder="Your name" required />
+
+  <label class="plusone">
+    <input type="checkbox" name="plus_one" value="Yes" /> PLUS ONE
+  </label>
+
+  <br><br>
+
+  <button type="submit">Confirm</button>
+</form>
+</section>
+
+<footer>
+BREAD. WINE. WITNESSES.
+</footer>
+
+</div>
+</div>
+
+<div class="transition" id="transition">
+  <div id="transitionText"></div>
+</div>
+
+<script>
+function toggleDark() {
+  document.body.classList.toggle('dark');
+}
+
+function openRSVP() {
+  document.getElementById('rsvpForm').style.display = 'block';
+}
+
+function showTransition(text) {
+  const t = document.getElementById('transition');
+  document.getElementById('transitionText').innerText = text;
+  t.classList.add('active');
+}
+
+function decline() {
+  showTransition("You will be missed.");
+}
+
+document.getElementById('rsvpForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+
+  const data = new FormData(this);
+
+  try {
+    const response = await fetch("https://formspree.io/f/mqeazlyp", {
+      method: "POST",
+      body: data,
+      headers: { "Accept": "application/json" }
+    });
+
+    if (response.ok) {
+      showTransition("Your place at the table is reserved.");
+      this.reset();
+      this.style.display = "none";
+    } else {
+      alert("Something went wrong. Please try again.");
+    }
+  } catch {
+    alert("Network error. Please retry.");
+  }
+});
+</script>
+
+</body>
+</html>
